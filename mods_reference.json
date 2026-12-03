@@ -1,0 +1,297 @@
+{
+    "schema_version": 1,
+    "server": "The Last Berserker",
+    "generated_at": "2026-12-03T06:49:22.235942+00:00",
+    "mod_count": 36,
+    "total_size": 11161298341,
+    "mods": [
+        {
+            "order": 1,
+            "workshop_id": "3725018456",
+            "pak": "Pippi.pak",
+            "size": 44851195,
+            "sha256": "E44DFF5BCA94C3B368986109090514ABDADF7618365A673E2474C4995965CCDC",
+            "mtime": 1795307546
+        },
+        {
+            "order": 2,
+            "workshop_id": "3722388367",
+            "pak": "ModControlPanel.pak",
+            "size": 921599,
+            "sha256": "A6CE433CBA8A600CAC2BE1B98FDFB2DFDFAB32D0685D4DCD67A4587455370635",
+            "mtime": 1794064438
+        },
+        {
+            "order": 3,
+            "workshop_id": "3721090132",
+            "pak": "ModAdmin.pak",
+            "size": 54637017,
+            "sha256": "409452A9F80A2A97CEB967B93457AF2C5FE7DFCFC089647A18281985CFDD7B9E",
+            "mtime": 1795706987
+        },
+        {
+            "order": 4,
+            "workshop_id": "3729640272",
+            "pak": "TotAdmin.pak",
+            "size": 235009891,
+            "sha256": "F67E8ECDEC46D7E784E9D54795047910FD4324CF8E3F48C24B9E9467C80003AE",
+            "mtime": 1795707048
+        },
+        {
+            "order": 5,
+            "workshop_id": "3775395478",
+            "pak": "DesolateLands.pak",
+            "size": 5451196219,
+            "sha256": "6E7799B7345A40FF3DCF4E5522B97B2E7EDF424D3B3B180A9937567196C6DA95",
+            "mtime": 1795754804
+        },
+        {
+            "order": 6,
+            "workshop_id": "3718637195",
+            "pak": "Siptah_MapRoom.pak",
+            "size": 7460617,
+            "sha256": "054A45357B6EF1292623D453F0725E8F5C62C2E23EBC991ED9A106F8117FCFE5",
+            "mtime": 1794786133
+        },
+        {
+            "order": 7,
+            "workshop_id": "3718199031",
+            "pak": "EnhancedArmoryAndArsenal.pak",
+            "size": 128308458,
+            "sha256": "9031B722E5AFD96179F0E26E858EDD5D746CD4F0315C5171626F1DA6E56D54B7",
+            "mtime": 1795004770
+        },
+        {
+            "order": 8,
+            "workshop_id": "3720330686",
+            "pak": "EAA_NPCEditPlugin.pak",
+            "size": 693435,
+            "sha256": "398EA6B3F15962E64E1DBB97A5063C079CEED43C2ADB1F8A6326F2B74E40AE9E",
+            "mtime": 1794951485
+        },
+        {
+            "order": 9,
+            "workshop_id": "3720326124",
+            "pak": "EnhancedArmoryandArsenalEnhancedAttributesAndLevel.pak",
+            "size": 1501513,
+            "sha256": "85BE93B7614EB9CB8EA4695AEBBF76756570AB17B16F7AE69C1D7EAC086F96E9",
+            "mtime": 1795801318
+        },
+        {
+            "order": 10,
+            "workshop_id": "3725707777",
+            "pak": "EAA_ThrallLevelIncrease.pak",
+            "size": 721468,
+            "sha256": "F29051AF42BF700C4C3533E6730E5AD1BCD5C2E8F1B09AE2DFBF0902BDAC168A",
+            "mtime": 1795805617
+        },
+        {
+            "order": 11,
+            "workshop_id": "3719604490",
+            "pak": "Retro_Purge.pak",
+            "size": 11005345,
+            "sha256": "B8CE1396F141BE335799F813F7CB9ADD24D95E812BD9494D265E881C31DC43AB",
+            "mtime": 1794786446
+        },
+        {
+            "order": 12,
+            "workshop_id": "3723538551",
+            "pak": "NightTerrors.pak",
+            "size": 11211661,
+            "sha256": "D528F835B2895669394607CACC7E6D3440B9E204EB838E1277CE16F895D04C83",
+            "mtime": 1795443361
+        },
+        {
+            "order": 13,
+            "workshop_id": "3721151274",
+            "pak": "ExilesExtreme.pak",
+            "size": 1864834889,
+            "sha256": "4A479A2837C294214CA7E6832F1D9DAE564A818C653ED39381C41300F989D04E",
+            "mtime": 1794509513
+        },
+        {
+            "order": 14,
+            "workshop_id": "3724540700",
+            "pak": "Beyond_Decor.pak",
+            "size": 1357518075,
+            "sha256": "8D7FE9A57ED03D23927867E7A13DF4373B2F87678A5DDF182BFBC16313957F4F",
+            "mtime": 1795061449
+        },
+        {
+            "order": 15,
+            "workshop_id": "3726392245",
+            "pak": "Heritage.pak",
+            "size": 1670128,
+            "sha256": "2FF651B482780293D3DB867260E64923DC0A70FC44BED828375A540EA82BB9BA",
+            "mtime": 1793964138
+        },
+        {
+            "order": 16,
+            "workshop_id": "3729384808",
+            "pak": "WonderBody_Enhanced.pak",
+            "size": 43167924,
+            "sha256": "2206991B649AFE8E1C1466102A451506CCCC59746F9F010E69242DA8675F26B7",
+            "mtime": 1794435687
+        },
+        {
+            "order": 17,
+            "workshop_id": "3731474693",
+            "pak": "HighHeels.pak",
+            "size": 61128804,
+            "sha256": "D1FAD0CD9B2014A578001B1BDA431A1F9FA134A4A0C6A61302CA697D8BE29C3D",
+            "mtime": 1795058183
+        },
+        {
+            "order": 18,
+            "workshop_id": "3742408955",
+            "pak": "GrimProductions_Enhanced.pak",
+            "size": 451268809,
+            "sha256": "7BC444030DCB16273CC18AC636F0B7317AC012BCD5782B19DFE9E8E8B5BD0992",
+            "mtime": 1795058192
+        },
+        {
+            "order": 19,
+            "workshop_id": "3720675879",
+            "pak": "Katis_Tattoos.pak",
+            "size": 78952042,
+            "sha256": "A4AB852DA215C2DFDB3CF83C37CAB1F338A0C906A90503E4CAF70F138D6CD3ED",
+            "mtime": 1796223598
+        },
+        {
+            "order": 20,
+            "workshop_id": "3773257948",
+            "pak": "NoCringeDances.pak",
+            "size": 2200711,
+            "sha256": "89E5B0A44DC5102A97507083EA59A95C799AB8D3E30AD2E4E2922D23CDEFDA72",
+            "mtime": 1794700985
+        },
+        {
+            "order": 21,
+            "workshop_id": "3731681816",
+            "pak": "Devious_Desires.pak",
+            "size": 554974139,
+            "sha256": "E6227EAB2FC0978E241CA698A1BDA500DB6943AC0CF7A1CE865B1E170F6F6903",
+            "mtime": 1795808136
+        },
+        {
+            "order": 22,
+            "workshop_id": "3720904511",
+            "pak": "BetterThralls.pak",
+            "size": 2854371,
+            "sha256": "C61935C8A4EA49A44B4F612641B8B9883587C807787E3A05E2B09ED5F25E8499",
+            "mtime": 1794954497
+        },
+        {
+            "order": 23,
+            "workshop_id": "3720753923",
+            "pak": "EnhancedPlayerIgnoresFollowerCollision.pak",
+            "size": 1570400,
+            "sha256": "15A16B574396307DD558A83511AD398A3AE5E4549E0DE442D0D41F45D942E187",
+            "mtime": 1794873705
+        },
+        {
+            "order": 24,
+            "workshop_id": "3721568940",
+            "pak": "FullBodyLoot.pak",
+            "size": 696847,
+            "sha256": "BD285EB0F41FA754DBF63E9D7BA106D16A87F7EB8FBE3FC5344D214EE6F5F258",
+            "mtime": 1793956499
+        },
+        {
+            "order": 25,
+            "workshop_id": "3720915336",
+            "pak": "StacksizePlus.pak",
+            "size": 760091,
+            "sha256": "CACF581F070526CE605CCA5F5EA0EE55FE3A20BB905C97993F469AE383F5D7E4",
+            "mtime": 1793956923
+        },
+        {
+            "order": 26,
+            "workshop_id": "3723101055",
+            "pak": "SortingBox.pak",
+            "size": 8537212,
+            "sha256": "9A15B71C298D750D5EEA9B84591FB044FFEB64DCC542951FC3C771B4A141371A",
+            "mtime": 1793957328
+        },
+        {
+            "order": 27,
+            "workshop_id": "3720948133",
+            "pak": "UnlockableContainers.pak",
+            "size": 21448274,
+            "sha256": "ABFAB07C2EEF9AE2793C91BB2195B25CC1DAD3799FE281219DF772E18DDA77A6",
+            "mtime": 1793905805
+        },
+        {
+            "order": 28,
+            "workshop_id": "3733835102",
+            "pak": "StorageReachExpanded.pak",
+            "size": 76795,
+            "sha256": "D0ECB936F07E33B9607568F80BB7D11C2F1C24032501B5B3E629934A01F7792C",
+            "mtime": 1796139531
+        },
+        {
+            "order": 29,
+            "workshop_id": "3748867573",
+            "pak": "UIMod_Hosav.pak",
+            "size": 26380488,
+            "sha256": "8B3D24017804FD32C758E4E17D0832A530979A617B921723716A8E46CB91BB86",
+            "mtime": 1795100174
+        },
+        {
+            "order": 30,
+            "workshop_id": "3719513784",
+            "pak": "Simple_Minimap.pak",
+            "size": 4835375,
+            "sha256": "04F31A75559665C1A949D7A9A632F9A777CE7D79E926032CFC9FD101B1626AC9",
+            "mtime": 1793905807
+        },
+        {
+            "order": 31,
+            "workshop_id": "3718655125",
+            "pak": "LLHighlight.pak",
+            "size": 1923429,
+            "sha256": "130E7592CF3FEE08A96C1C18F5A8F26FEC354755421281D438AD2432C54367DA",
+            "mtime": 1793956721
+        },
+        {
+            "order": 32,
+            "workshop_id": "3730881060",
+            "pak": "No-Rain.pak",
+            "size": 1093755,
+            "sha256": "A81711729A52C05F873766FBA0D31766B8C0389CFB99829D011588C5F9DD6D10",
+            "mtime": 1795216044
+        },
+        {
+            "order": 33,
+            "workshop_id": "3796377816",
+            "pak": "BPFix.pak",
+            "size": 570381,
+            "sha256": "414FD94E2D843574D272D7A44112ACFE002650F89A176A63569DDA094803FFC6",
+            "mtime": 1793907244
+        },
+        {
+            "order": 34,
+            "workshop_id": "3755091710",
+            "pak": "No_Building_Placement_Restrictions.pak",
+            "size": 4003581,
+            "sha256": "0A04AA7940B9D8B0B1A531514C3710D9C77B1BC199AD89D19DA11672EC4F682B",
+            "mtime": 1794511105
+        },
+        {
+            "order": 35,
+            "workshop_id": "3751947496",
+            "pak": "IdeaPoet_EditAppearance.pak",
+            "size": 5108760,
+            "sha256": "4EF747DA31A3B8676B079562B3982A487376CEAB5E75D7F8A40FA6E04DA0F01D",
+            "mtime": 1793908073
+        },
+        {
+            "order": 36,
+            "workshop_id": "3721096154",
+            "pak": "TotCustom.pak",
+            "size": 718204643,
+            "sha256": "E506F89198EB521BCF70FBAAFF6B505AB97C84C797C9F6F5BF87215B885F56B5",
+            "mtime": 1795707153
+        }
+    ]
+}
