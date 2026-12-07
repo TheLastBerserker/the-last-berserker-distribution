@@ -1,9 +1,9 @@
 {
     "schema_version": 1,
     "server": "The Last Berserker",
-    "generated_at": "2026-12-03T06:49:22.235942+00:00",
+    "generated_at": "2026-12-06T12:23:56.860159+00:00",
     "mod_count": 36,
-    "total_size": 11161298341,
+    "total_size": 11160361875,
     "mods": [
         {
             "order": 1,
@@ -241,9 +241,9 @@
             "order": 30,
             "workshop_id": "3719513784",
             "pak": "Simple_Minimap.pak",
-            "size": 4835375,
-            "sha256": "04F31A75559665C1A949D7A9A632F9A777CE7D79E926032CFC9FD101B1626AC9",
-            "mtime": 1793905807
+            "size": 3898909,
+            "sha256": "D7C8DDA537936E53E2D23C873948436BC6D79224DA14C11CEF196FE2C1A65709",
+            "mtime": 1796399521
         },
         {
             "order": 31,
