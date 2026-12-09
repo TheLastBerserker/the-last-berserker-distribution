@@ -1,9 +1,9 @@
 {
     "schema_version": 1,
     "server": "The Last Berserker",
-    "generated_at": "2026-12-06T12:23:56.860159+00:00",
-    "mod_count": 36,
-    "total_size": 11160361875,
+    "generated_at": "2026-12-09T02:29:28.493100+00:00",
+    "mod_count": 35,
+    "total_size": 11160285080,
     "mods": [
         {
             "order": 1,
@@ -223,14 +223,6 @@
         },
         {
             "order": 28,
-            "workshop_id": "3733835102",
-            "pak": "StorageReachExpanded.pak",
-            "size": 76795,
-            "sha256": "D0ECB936F07E33B9607568F80BB7D11C2F1C24032501B5B3E629934A01F7792C",
-            "mtime": 1796139531
-        },
-        {
-            "order": 29,
             "workshop_id": "3748867573",
             "pak": "UIMod_Hosav.pak",
             "size": 26380488,
@@ -238,7 +230,7 @@
             "mtime": 1795100174
         },
         {
-            "order": 30,
+            "order": 29,
             "workshop_id": "3719513784",
             "pak": "Simple_Minimap.pak",
             "size": 3898909,
@@ -246,7 +238,7 @@
             "mtime": 1796399521
         },
         {
-            "order": 31,
+            "order": 30,
             "workshop_id": "3718655125",
             "pak": "LLHighlight.pak",
             "size": 1923429,
@@ -254,7 +246,7 @@
             "mtime": 1793956721
         },
         {
-            "order": 32,
+            "order": 31,
             "workshop_id": "3730881060",
             "pak": "No-Rain.pak",
             "size": 1093755,
@@ -262,7 +254,7 @@
             "mtime": 1795216044
         },
         {
-            "order": 33,
+            "order": 32,
             "workshop_id": "3796377816",
             "pak": "BPFix.pak",
             "size": 570381,
@@ -270,7 +262,7 @@
             "mtime": 1793907244
         },
         {
-            "order": 34,
+            "order": 33,
             "workshop_id": "3755091710",
             "pak": "No_Building_Placement_Restrictions.pak",
             "size": 4003581,
@@ -278,7 +270,7 @@
             "mtime": 1794511105
         },
         {
-            "order": 35,
+            "order": 34,
             "workshop_id": "3751947496",
             "pak": "IdeaPoet_EditAppearance.pak",
             "size": 5108760,
@@ -286,7 +278,7 @@
             "mtime": 1793908073
         },
         {
-            "order": 36,
+            "order": 35,
             "workshop_id": "3721096154",
             "pak": "TotCustom.pak",
             "size": 718204643,
