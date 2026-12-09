@@ -1,9 +1,9 @@
 {
     "schema_version": 1,
     "server": "The Last Berserker",
-    "generated_at": "2026-12-09T02:29:28.493100+00:00",
+    "generated_at": "2026-12-09T15:55:50.193685+00:00",
     "mod_count": 35,
-    "total_size": 11160285080,
+    "total_size": 11160614365,
     "mods": [
         {
             "order": 1,
@@ -105,9 +105,9 @@
             "order": 13,
             "workshop_id": "3721151274",
             "pak": "ExilesExtreme.pak",
-            "size": 1864834889,
-            "sha256": "4A479A2837C294214CA7E6832F1D9DAE564A818C653ED39381C41300F989D04E",
-            "mtime": 1794509513
+            "size": 1865164174,
+            "sha256": "F65F8B0D512A873469233264FA44BCAF9428F7E61484A31F57640628F8C10F47",
+            "mtime": 1796831656
         },
         {
             "order": 14,
