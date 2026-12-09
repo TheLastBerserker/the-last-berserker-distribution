@@ -1,9 +1,9 @@
 {
     "schema_version": 1,
     "server": "The Last Berserker",
-    "generated_at": "2026-12-09T15:55:50.193685+00:00",
+    "generated_at": "2026-12-09T19:32:00.577494+00:00",
     "mod_count": 35,
-    "total_size": 11160614365,
+    "total_size": 11160883547,
     "mods": [
         {
             "order": 1,
@@ -25,9 +25,9 @@
             "order": 3,
             "workshop_id": "3721090132",
             "pak": "ModAdmin.pak",
-            "size": 54637017,
-            "sha256": "409452A9F80A2A97CEB967B93457AF2C5FE7DFCFC089647A18281985CFDD7B9E",
-            "mtime": 1795706987
+            "size": 54906199,
+            "sha256": "FC1F609CC097C47CB007397E5F90637BE91D4CEEAEEDDAB58EE1D5F957BC3C9A",
+            "mtime": 1796844401
         },
         {
             "order": 4,
@@ -35,7 +35,7 @@
             "pak": "TotAdmin.pak",
             "size": 235009891,
             "sha256": "F67E8ECDEC46D7E784E9D54795047910FD4324CF8E3F48C24B9E9467C80003AE",
-            "mtime": 1795707048
+            "mtime": 1796844468
         },
         {
             "order": 5,
@@ -283,7 +283,7 @@
             "pak": "TotCustom.pak",
             "size": 718204643,
             "sha256": "E506F89198EB521BCF70FBAAFF6B505AB97C84C797C9F6F5BF87215B885F56B5",
-            "mtime": 1795707153
+            "mtime": 1796844371
         }
     ]
 }
